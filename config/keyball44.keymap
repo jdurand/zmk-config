@@ -286,7 +286,7 @@
 &kp TAB           &kp Q        &kp W      &kp E         &kp R       &kp T                                         &kp Y       &kp U    &kp I       &kp O    &kp P                  &kp BSPC
 &mt LCTRL ESCAPE  &mt LSHFT A  &lt 3 S    &mt LALT D    &lt 2 F     &kp G                                         &kp H       &lt 2 J  &mt LALT K  &lt 3 L  &mt RSHFT SEMI         &kp SQT
 &mt LSHFT ENTER   &kp Z        &kp X      &kp C         &kp V       &kp B                                         &kp N       &kp M    &kp COMMA   &kp DOT  &kp SLASH              &mt RSHFT ENTER
-                               &kp LGUI   &kp LALT      &aero_gui   &lt 1 SPACE  &lt 6 RALT           &lt 8 RGUI  &lt 5 BSPC                                &kp LC(LA(SPACE))
+                               &kp LGUI   &kp LALT      &aero_gui   &lt 1 SPACE  &lt 6 RALT           &lt 8 RGUI  &lt 5 BSPC                                &kp GLOBE
             >;
         };
 
