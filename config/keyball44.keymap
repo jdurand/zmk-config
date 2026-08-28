@@ -140,6 +140,13 @@
             label = "TMUX_G";
         };
 
+        tmux_z: tmux_z {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LC(A) &kp Z>;
+            label = "TMUX_Z";
+        };
+
         tmux_space: tmux_space {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -307,7 +314,7 @@
             bindings = <
 &trans  &trans   &trans   &trans   &trans   &tmux_space                          &kp PLUS   &kp LBKT  &kp RBKT  &kp DQT    &kp PIPE   &none
 &trans  &tmux_a  &tmux_s  &tmux_d  &tmux_f  &tmux_g                              &kp MINUS  &kp LPAR  &kp RPAR  &kp SQT    &kp EQUAL  &kp TILDE
-&trans  &trans   &trans   &trans   &trans   &trans                               &kp UNDER  &kp LBRC  &kp RBRC  &kp GRAVE  &kp BSLH   &none
+&trans  &tmux_z  &trans   &trans   &trans   &trans                               &kp UNDER  &kp LBRC  &kp RBRC  &kp GRAVE  &kp BSLH   &none
                  &trans   &trans   &trans   &trans       &trans          &trans  &trans                                    &trans
             >;
         };
